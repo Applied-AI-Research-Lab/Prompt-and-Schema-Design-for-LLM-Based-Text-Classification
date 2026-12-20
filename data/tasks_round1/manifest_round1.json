@@ -1,0 +1,18 @@
+{
+ "sha256_test": "e86a1edc94f6c4d2286df30853386c130a6aba53f625ca68445fff5499573208",
+ "oot_extra": {
+  "oot_extra_h2 Mortgage": 131,
+  "oot_extra_h3 Prepaid card": 140,
+  "oot_extra_h4 Credit card": 57,
+  "oot_extra_h5 Debt or credit management": 140
+ },
+ "skip_pool": false,
+ "clinc_source_sha256": {
+  "data_full.json": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+  "domains.json": "b947b579d3b8e74b06f93b01083d8efaff2888b43a3e362533bd88a6e1211b3a"
+ },
+ "clinc_inscope": 1000,
+ "clinc_oos": 500,
+ "clinc_intents_in_sample": 150,
+ "sha256_oot_extra": "7653542bed23e889dd8d5eacf245212880da93c014d0dfce4ea27b700e490ec3"
+}

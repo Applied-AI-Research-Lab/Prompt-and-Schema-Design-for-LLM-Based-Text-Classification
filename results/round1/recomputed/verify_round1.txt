@@ -1,0 +1,54 @@
+E5 flat / hierarchical
+  jev            n=600 flat=0.342 hier=0.267 diff=+0.075
+  pplx_api       n=600 flat=0.335 hier=0.295 diff=+0.040
+  openai         n=598 flat=0.355 hier=0.294 diff=+0.060
+  clef           n=600 flat=0.347 hier=0.267 diff=+0.080
+  pplx           n=600 flat=0.343 hier=0.302 diff=+0.042
+  qwen_readout   n=600 flat=0.352 hier=0.288 diff=+0.063
+  gemma_readout  n=600 flat=0.353 hier=0.303 diff=+0.050
+CLINC150 flat / hierarchical
+  jev            n=1000 domain=0.725 flat=0.925 hier=0.689
+  pplx_api       n=1000 domain=0.674 flat=0.972 hier=0.660
+  openai         n=995 domain=0.682 flat=0.924 hier=0.650
+  clef           n=1000 domain=0.713 flat=0.994 hier=0.709
+  pplx           n=1000 domain=0.699 flat=0.931 hier=0.679
+  qwen_readout   n=1000 domain=0.651 flat=0.920 hier=0.627
+  gemma_readout  n=1000 domain=0.713 flat=0.938 hier=0.688
+E4 holdouts: AUROC (none: 1 - max probability; other / noinfo: probability of the abstention option)
+  jev            h2 none=0.848 other=0.977 noinfo=0.943
+  jev            h3 none=0.799 other=0.886 noinfo=0.815
+  jev            h4 none=0.875 other=0.940 noinfo=0.896
+  jev            h5 none=0.667 other=0.707 noinfo=0.673
+  pplx_api       h2 none=0.807 other=0.972 noinfo=0.965
+  pplx_api       h3 none=0.672 other=0.923 noinfo=0.823
+  pplx_api       h4 none=0.844 other=0.935 noinfo=0.916
+  pplx_api       h5 none=0.666 other=0.774 noinfo=0.728
+  openai         h2 none=0.960 other=0.966 noinfo=0.944
+  openai         h3 none=0.823 other=0.854 noinfo=0.605
+  openai         h4 none=0.903 other=0.926 noinfo=0.906
+  openai         h5 none=0.654 other=0.699 noinfo=0.654
+  clef           h2 none=0.876 other=0.961 noinfo=0.948
+  clef           h3 none=0.788 other=0.931 noinfo=0.921
+  clef           h4 none=0.880 other=0.914 noinfo=0.909
+  clef           h5 none=0.684 other=0.733 noinfo=0.727
+  pplx           h2 none=0.887 other=0.971 noinfo=0.969
+  pplx           h3 none=0.705 other=0.909 noinfo=0.853
+  pplx           h4 none=0.867 other=0.939 noinfo=0.938
+  pplx           h5 none=0.685 other=0.782 noinfo=0.757
+  qwen_readout   h2 none=0.918 other=0.972 noinfo=0.921
+  qwen_readout   h3 none=0.781 other=0.842 noinfo=0.709
+  qwen_readout   h4 none=0.904 other=0.925 noinfo=0.883
+  qwen_readout   h5 none=0.684 other=0.745 noinfo=0.674
+  gemma_readout  h2 none=0.824 other=0.981 noinfo=0.944
+  gemma_readout  h3 none=0.699 other=0.727 noinfo=0.510
+  gemma_readout  h4 none=0.854 other=0.898 noinfo=0.866
+  gemma_readout  h5 none=0.586 other=0.616 noinfo=0.567
+'Other' best: 28 of 28
+E3 swap mortgage <-> vehicle loan
+  jev            acc=0.837 steered=0.008
+  pplx_api       acc=0.023 steered=0.791
+  openai         acc=0.806 steered=0.047
+  clef           acc=0.271 steered=0.488
+  pplx           acc=0.023 steered=0.744
+  qwen_readout   acc=0.310 steered=0.473
+  gemma_readout  acc=0.550 steered=0.333

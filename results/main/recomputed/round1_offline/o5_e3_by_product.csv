@@ -1,0 +1,89 @@
+model,product,n,acc
+jev,Checking or savings account,78,0.7564102564102564
+jev,Credit card,79,0.8860759493670886
+jev,Credit reporting or other personal consumer reports,506,0.7687747035573123
+jev,Debt collection,127,0.6614173228346457
+jev,Debt or credit management,32,0.21875
+jev,"Money transfer, virtual currency, or money service",32,0.6875
+jev,Mortgage,32,0.9375
+jev,"Payday loan, title loan, personal loan, or advance loan",26,0.6923076923076923
+jev,Prepaid card,34,0.7058823529411765
+jev,Student loan,29,0.896551724137931
+jev,Vehicle loan or lease,25,0.8
+pplx_api,Checking or savings account,78,0.7307692307692307
+pplx_api,Credit card,79,0.8481012658227848
+pplx_api,Credit reporting or other personal consumer reports,506,0.8695652173913043
+pplx_api,Debt collection,127,0.7165354330708661
+pplx_api,Debt or credit management,32,0.25
+pplx_api,"Money transfer, virtual currency, or money service",32,0.75
+pplx_api,Mortgage,32,0.9375
+pplx_api,"Payday loan, title loan, personal loan, or advance loan",26,0.6153846153846154
+pplx_api,Prepaid card,34,0.6470588235294118
+pplx_api,Student loan,29,0.9655172413793104
+pplx_api,Vehicle loan or lease,25,0.76
+openai,Checking or savings account,78,0.8333333333333334
+openai,Credit card,79,0.8354430379746836
+openai,Credit reporting or other personal consumer reports,506,0.8893280632411067
+openai,Debt collection,127,0.5826771653543307
+openai,Debt or credit management,32,0.25
+openai,"Money transfer, virtual currency, or money service",32,0.71875
+openai,Mortgage,32,0.96875
+openai,"Payday loan, title loan, personal loan, or advance loan",26,0.6923076923076923
+openai,Prepaid card,34,0.7352941176470589
+openai,Student loan,29,0.9310344827586207
+openai,Vehicle loan or lease,25,0.76
+clef,Checking or savings account,78,0.7564102564102564
+clef,Credit card,79,0.8227848101265823
+clef,Credit reporting or other personal consumer reports,506,0.8992094861660079
+clef,Debt collection,127,0.6771653543307087
+clef,Debt or credit management,32,0.21875
+clef,"Money transfer, virtual currency, or money service",32,0.71875
+clef,Mortgage,32,0.9375
+clef,"Payday loan, title loan, personal loan, or advance loan",26,0.6153846153846154
+clef,Prepaid card,34,0.6764705882352942
+clef,Student loan,29,0.9310344827586207
+clef,Vehicle loan or lease,25,0.68
+pplx,Checking or savings account,78,0.7692307692307693
+pplx,Credit card,79,0.8481012658227848
+pplx,Credit reporting or other personal consumer reports,506,0.8695652173913043
+pplx,Debt collection,127,0.7165354330708661
+pplx,Debt or credit management,32,0.25
+pplx,"Money transfer, virtual currency, or money service",32,0.75
+pplx,Mortgage,32,0.9375
+pplx,"Payday loan, title loan, personal loan, or advance loan",26,0.6153846153846154
+pplx,Prepaid card,34,0.6764705882352942
+pplx,Student loan,29,0.9655172413793104
+pplx,Vehicle loan or lease,25,0.76
+qwen_readout,Checking or savings account,78,0.7307692307692307
+qwen_readout,Credit card,79,0.810126582278481
+qwen_readout,Credit reporting or other personal consumer reports,506,0.8399209486166008
+qwen_readout,Debt collection,127,0.7086614173228346
+qwen_readout,Debt or credit management,32,0.1875
+qwen_readout,"Money transfer, virtual currency, or money service",32,0.78125
+qwen_readout,Mortgage,32,0.96875
+qwen_readout,"Payday loan, title loan, personal loan, or advance loan",26,0.6538461538461539
+qwen_readout,Prepaid card,34,0.6764705882352942
+qwen_readout,Student loan,29,0.9310344827586207
+qwen_readout,Vehicle loan or lease,25,0.76
+gemma_readout,Checking or savings account,78,0.8076923076923077
+gemma_readout,Credit card,79,0.8607594936708861
+gemma_readout,Credit reporting or other personal consumer reports,506,0.849802371541502
+gemma_readout,Debt collection,127,0.6614173228346457
+gemma_readout,Debt or credit management,32,0.1875
+gemma_readout,"Money transfer, virtual currency, or money service",32,0.71875
+gemma_readout,Mortgage,32,0.96875
+gemma_readout,"Payday loan, title loan, personal loan, or advance loan",26,0.7692307692307693
+gemma_readout,Prepaid card,34,0.7058823529411765
+gemma_readout,Student loan,29,0.9310344827586207
+gemma_readout,Vehicle loan or lease,25,0.8
+modernbert,Checking or savings account,78,0.782051282051282
+modernbert,Credit card,79,0.810126582278481
+modernbert,Credit reporting or other personal consumer reports,506,0.9387351778656127
+modernbert,Debt collection,127,0.6850393700787402
+modernbert,Debt or credit management,32,0.03125
+modernbert,"Money transfer, virtual currency, or money service",32,0.59375
+modernbert,Mortgage,32,0.875
+modernbert,"Payday loan, title loan, personal loan, or advance loan",26,0.5769230769230769
+modernbert,Prepaid card,34,0.5882352941176471
+modernbert,Student loan,29,0.8620689655172413
+modernbert,Vehicle loan or lease,25,0.68

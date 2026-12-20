@@ -1,0 +1,616 @@
+{
+ "Money transfer, virtual currency, or money service": {
+  "Fraud or scam": [],
+  "Overdraft, savings, or rewards features": [],
+  "Other transaction problem": [],
+  "Confusing or missing disclosures": [],
+  "Problem with customer service": [],
+  "Other service problem": [],
+  "Unauthorized transactions or other transaction problem": [],
+  "Managing, opening, or closing your mobile wallet account": [],
+  "Money was not available when promised": [],
+  "Unexpected or other fees": [],
+  "Confusing or misleading advertising or marketing": [],
+  "Wrong amount charged or received": [],
+  "Problem adding money": [],
+  "Lost or stolen money order": [],
+  "Lost or stolen check": [],
+  "Incorrect exchange rate": [],
+  "Trouble accessing funds in your mobile or digital wallet": []
+ },
+ "Checking or savings account": {
+  "Managing an account": [
+   "Banking errors",
+   "Cashing a check",
+   "Deposits and withdrawals",
+   "Deposits or withdrawals",
+   "Fee problem",
+   "Funds not handled or disbursed as instructed",
+   "Problem accessing account",
+   "Problem making or receiving payments",
+   "Problem using a debit or ATM card",
+   "Problem with fees or penalties",
+   "Problem with renewal"
+  ],
+  "Opening an account": [
+   "Account opened as a result of fraud",
+   "Account opened without my consent or knowledge",
+   "Confusing or missing disclosures",
+   "Didn't receive terms that were advertised",
+   "Unable to open an account"
+  ],
+  "Problem with a lender or other company charging your account": [
+   "Can't stop withdrawals from your account",
+   "Money was taken from your account on the wrong day or for the wrong amount",
+   "Transaction was not authorized"
+  ],
+  "Closing an account": [
+   "Can't close your account",
+   "Company closed your account",
+   "Fees charged for closing account",
+   "Funds not received from closed account"
+  ],
+  "Incorrect information on your report": [
+   "Account information incorrect",
+   "Account status incorrect",
+   "Information belongs to someone else",
+   "Information is missing that should be on the report",
+   "Personal information incorrect",
+   "Public record information inaccurate"
+  ],
+  "Problem caused by your funds being low": [
+   "Bounced checks or returned payments",
+   "Late or other fees",
+   "Non-sufficient funds and associated fees",
+   "Overdrafts and overdraft fees"
+  ],
+  "Credit monitoring or identity theft protection services": [
+   "Billing dispute for services",
+   "Didn't receive services that were advertised",
+   "Problem canceling credit monitoring or identify theft protection service",
+   "Problem with product or service terms changing",
+   "Received unwanted marketing or advertising"
+  ],
+  "Problem with a credit reporting company's investigation into an existing problem": [
+   "Difficulty submitting a dispute or getting information about a dispute over the phone"
+  ],
+  "Problem with fraud alerts or security freezes": [],
+  "Improper use of your report": [
+   "Credit inquiries on your report that you don't recognize",
+   "Received unsolicited financial product or insurance offers after opting out",
+   "Reporting company used your report improperly"
+  ],
+  "Problem with a company's investigation into an existing problem": [
+   "Difficulty submitting a dispute or getting information about a dispute over the phone",
+   "Investigation took more than 30 days",
+   "Problem with personal statement of dispute",
+   "Their investigation did not fix an error on your report",
+   "Was not notified of investigation status or results"
+  ],
+  "Unable to get your credit report or credit score": [
+   "Problem getting your free annual credit report"
+  ]
+ },
+ "Vehicle loan or lease": {
+  "Managing the loan or lease": [
+   "Billing problem",
+   "Loan sold or transferred to another company",
+   "Problem with additional products or services purchased with the loan",
+   "Problem with fees charged",
+   "Problem with the interest rate"
+  ],
+  "Getting a loan or lease": [
+   "Changes in terms mid-deal or after closing",
+   "Confusing or misleading advertising",
+   "Confusing or misleading advertising or marketing",
+   "Credit denial",
+   "Did not receive car title",
+   "Fraudulent loan",
+   "High-pressure sales tactics",
+   "Loan opened without my consent or knowledge",
+   "Problem with a trade-in",
+   "Problem with additional add-on products or services purchased with the loan",
+   "Problem with signing the paperwork"
+  ],
+  "Struggling to pay your loan": [
+   "Denied request to lower payments",
+   "Lender trying to repossess or disable the vehicle",
+   "Loan balance remaining after the vehicle is repossessed and sold",
+   "Problem after you declared or threatened to declare bankruptcy"
+  ],
+  "Problems at the end of the loan or lease": [
+   "Excess mileage, damage, or wear fees, or other problem after the lease is finished",
+   "Problem extending the lease",
+   "Problem related to refinancing",
+   "Problem when attempting to purchase vehicle at the end of the lease",
+   "Problem while selling or giving up the vehicle",
+   "Problem with paying off the loan",
+   "Termination fees or other problem when ending the lease early",
+   "Unable to receive car title or other problem after the loan is paid off"
+  ],
+  "Improper use of your report": [
+   "Credit inquiries on your report that you don't recognize",
+   "Received unsolicited financial product or insurance offers after opting out",
+   "Report provided to employer without your written authorization",
+   "Reporting company used your report improperly"
+  ],
+  "Incorrect information on your report": [
+   "Account information incorrect",
+   "Account status incorrect",
+   "Information belongs to someone else",
+   "Information is missing that should be on the report",
+   "Old information reappears or never goes away",
+   "Personal information incorrect",
+   "Public record information inaccurate"
+  ],
+  "Problem with a credit reporting company's investigation into an existing problem": [
+   "Investigation took more than 30 days",
+   "Problem with personal statement of dispute"
+  ],
+  "Unable to get your credit report or credit score": [
+   "Other problem getting your report or credit score"
+  ],
+  "Repossession": [
+   "Account reinstatement or redemption after repossession",
+   "Company communicating payment assistance or payment extension options",
+   "Company explaining amount owed",
+   "Damage caused or loss of personal items in vehicle during the actual repossession",
+   "Deficiency balance after repossession",
+   "Lender trying to repossess or disable the vehicle",
+   "Loan balance remaining after the vehicle is repossessed and sold",
+   "Notice to repossess",
+   "Voluntary repossession"
+  ],
+  "Problem with a company's investigation into an existing problem": [
+   "Difficulty submitting a dispute or getting information about a dispute over the phone",
+   "Investigation took more than 30 days",
+   "Problem with personal statement of dispute",
+   "Their investigation did not fix an error on your report",
+   "Was not notified of investigation status or results"
+  ],
+  "Credit monitoring or identity theft protection services": [
+   "Billing dispute for services",
+   "Didn't receive services that were advertised",
+   "Problem canceling credit monitoring or identify theft protection service",
+   "Problem with product or service terms changing"
+  ],
+  "Problem with fraud alerts or security freezes": []
+ },
+ "Debt collection": {
+  "Took or threatened to take negative or legal action": [
+   "Collected or attempted to collect exempt funds",
+   "Seized or attempted to seize your property",
+   "Sued you in a state where you do not live or did not sign for the debt",
+   "Sued you without properly notifying you of lawsuit",
+   "Threatened or suggested your credit would be damaged",
+   "Threatened to arrest you or take you to jail if you do not pay",
+   "Threatened to sue you for very old debt",
+   "Threatened to turn you in to immigration or deport you"
+  ],
+  "Attempts to collect debt not owed": [
+   "Debt is not yours",
+   "Debt was already discharged in bankruptcy and is no longer owed",
+   "Debt was paid",
+   "Debt was result of identity theft"
+  ],
+  "Communication tactics": [
+   "Called before 8am or after 9pm",
+   "Frequent or repeated calls",
+   "Frequent or repeated messages",
+   "Used obscene, profane, or other abusive language",
+   "You told them to stop contacting you, but they keep trying"
+  ],
+  "Threatened to contact someone or share information improperly": [
+   "Contacted you after you asked them to stop",
+   "Contacted you instead of your attorney",
+   "Contacted your employer",
+   "Talked to a third-party about your debt"
+  ],
+  "False statements or representation": [
+   "Attempted to collect wrong amount",
+   "Impersonated attorney, law enforcement, or government official",
+   "Indicated you were committing crime by not paying debt",
+   "Told you not to respond to a lawsuit they filed against you"
+  ],
+  "Written notification about debt": [
+   "Didn't receive enough information to verify debt",
+   "Didn't receive notice of right to dispute",
+   "Notification didn't disclose it was an attempt to collect a debt"
+  ],
+  "Electronic communications": [
+   "Contacted before 8am or after 9pm",
+   "Frequent or repeated messages",
+   "Used obscene, profane, or other abusive language",
+   "You told them to stop contacting you, but they keep trying"
+  ]
+ },
+ "Mortgage": {
+  "Struggling to pay mortgage": [
+   "An existing modification, forbearance plan, short sale, or other loss mitigation relief",
+   "Applying for or obtaining a modification, forbearance plan, short sale, or deed-in-lieu",
+   "Foreclosure",
+   "Trying to communicate with the company to fix an issue related to modification, forbearance, short sale, deed-in-lieu, bankruptcy, or foreclosure"
+  ],
+  "Trouble during payment process": [
+   "Escrow, taxes, or insurance",
+   "Fees charged",
+   "Interest rate",
+   "Lien release",
+   "Loan sold or transferred to another company",
+   "Paying off the loan",
+   "Payment process",
+   "Private mortgage insurance (PMI)",
+   "Trying to communicate with the company to fix an issue while managing or servicing your loan"
+  ],
+  "Improper use of your report": [
+   "Credit inquiries on your report that you don't recognize",
+   "Report provided to employer without your written authorization",
+   "Reporting company used your report improperly"
+  ],
+  "Problem with a credit reporting company's investigation into an existing problem": [
+   "Investigation took more than 30 days",
+   "Problem with personal statement of dispute",
+   "Their investigation did not fix an error on your report"
+  ],
+  "Incorrect information on your report": [
+   "Account information incorrect",
+   "Account status incorrect",
+   "Information belongs to someone else",
+   "Information is missing that should be on the report",
+   "Old information reappears or never goes away",
+   "Personal information incorrect",
+   "Public record information inaccurate"
+  ],
+  "Applying for a mortgage or refinancing an existing mortgage": [
+   "Application denials",
+   "Changes in loan terms during the application process",
+   "Confusing or misleading advertising or marketing",
+   "Delays in the application process",
+   "Fees or costs during the application process",
+   "Loan estimate or other related disclosures",
+   "Negative impact of inaccurate appraisal",
+   "Trying to communicate with the company to fix an issue with the application process"
+  ],
+  "Closing on a mortgage": [
+   "Changes in loan terms during or after closing",
+   "Closing disclosure or other related disclosures",
+   "Delays with the closing process",
+   "Fees or costs after closing",
+   "Setting up an escrow account for taxes and insurance",
+   "Trying to communicate with the company to fix an issue with the loan closing"
+  ],
+  "Credit monitoring or identity theft protection services": [
+   "Billing dispute for services",
+   "Didn't receive services that were advertised",
+   "Problem canceling credit monitoring or identify theft protection service",
+   "Problem with product or service terms changing",
+   "Received unwanted marketing or advertising"
+  ],
+  "Unable to get your credit report or credit score": [
+   "Other problem getting your report or credit score"
+  ],
+  "Problem with fraud alerts or security freezes": [],
+  "Problem with a company's investigation into an existing problem": [
+   "Difficulty submitting a dispute or getting information about a dispute over the phone",
+   "Investigation took more than 30 days",
+   "Problem with personal statement of dispute",
+   "Their investigation did not fix an error on your report",
+   "Was not notified of investigation status or results"
+  ]
+ },
+ "Student loan": {
+  "Struggling to repay your loan": [
+   "Bankruptcy",
+   "Can't get other flexible options for repaying your loan",
+   "Can't temporarily delay making payments",
+   "Problem lowering your monthly payments",
+   "Problem with forgiveness, cancellation, or discharge",
+   "Problem with your payment plan"
+  ],
+  "Dealing with your lender or servicer": [
+   "Co-signer",
+   "Don't agree with the fees charged",
+   "Keep getting calls about your loan",
+   "Need information about your loan balance or loan terms",
+   "Problem with customer service",
+   "Received bad information about your loan",
+   "Trouble with how payments are being handled"
+  ],
+  "Getting a loan": [
+   "Changes in terms mid-deal or after closing",
+   "Confusing or misleading advertising",
+   "Denied loan",
+   "Fraudulent loan",
+   "High pressure sales tactics or recruiting",
+   "Issues with financial aid services",
+   "Loan opened without my consent or knowledge",
+   "Problem with the interest rate"
+  ],
+  "Incorrect information on your report": [
+   "Account information incorrect",
+   "Account status incorrect",
+   "Information belongs to someone else",
+   "Information is missing that should be on the report",
+   "Old information reappears or never goes away",
+   "Personal information incorrect",
+   "Public record information inaccurate"
+  ],
+  "Improper use of your report": [
+   "Credit inquiries on your report that you don't recognize",
+   "Report provided to employer without your written authorization",
+   "Reporting company used your report improperly"
+  ],
+  "Problem with a credit reporting company's investigation into an existing problem": [
+   "Investigation took more than 30 days",
+   "Their investigation did not fix an error on your report"
+  ],
+  "Problem with fraud alerts or security freezes": [],
+  "Credit monitoring or identity theft protection services": [
+   "Billing dispute for services",
+   "Didn't receive services that were advertised",
+   "Problem canceling credit monitoring or identify theft protection service",
+   "Problem with product or service terms changing"
+  ],
+  "Unable to get your credit report or credit score": [
+   "Other problem getting your report or credit score"
+  ],
+  "Problem with a company's investigation into an existing problem": [
+   "Difficulty submitting a dispute or getting information about a dispute over the phone",
+   "Investigation took more than 30 days",
+   "Problem with personal statement of dispute",
+   "Their investigation did not fix an error on your report",
+   "Was not notified of investigation status or results"
+  ],
+  "Issue with income share agreement": [
+   "Billing or statement issues",
+   "Dealing with provider of income share agreement",
+   "Marketing or disclosure issues",
+   "Payment issues"
+  ],
+  "Issue where my lender is my school": [
+   "Cannot graduate, receive diploma, or get transcript due to money owed",
+   "Issues with fees connected to the loan"
+  ]
+ },
+ "Credit reporting or other personal consumer reports": {
+  "Problem with a company's investigation into an existing problem": [
+   "Difficulty submitting a dispute or getting information about a dispute over the phone",
+   "Investigation took more than 30 days",
+   "Problem with personal statement of dispute",
+   "Their investigation did not fix an error on your report",
+   "Was not notified of investigation status or results"
+  ],
+  "Incorrect information on your report": [
+   "Account information incorrect",
+   "Account status incorrect",
+   "Information belongs to someone else",
+   "Information is incorrect",
+   "Information is missing that should be on the report",
+   "Information that should be on the report is missing",
+   "Old information reappears or never goes away",
+   "Personal information incorrect",
+   "Public record information inaccurate"
+  ],
+  "Improper use of your report": [
+   "Credit inquiries on your report that you don't recognize",
+   "Received unsolicited financial product or insurance offers after opting out",
+   "Report provided to employer without your written authorization",
+   "Reporting company used your report improperly"
+  ],
+  "Unable to get your credit report or credit score": [
+   "Other problem getting your report or credit score",
+   "Problem getting your free annual credit report"
+  ],
+  "Credit monitoring or identity theft protection services": [
+   "Billing dispute for services",
+   "Didn't receive services that were advertised",
+   "Problem canceling credit monitoring or identify theft protection service",
+   "Problem with product or service terms changing",
+   "Received unwanted marketing or advertising"
+  ],
+  "Problem with a company's investigation into an existing issue": [
+   "Difficulty submitting a dispute or getting information about a dispute over the phone",
+   "Investigation took more than 30 days",
+   "Problem with personal statement of dispute",
+   "Their investigation did not fix an error on your report",
+   "Was not notified of investigation status or results"
+  ],
+  "Problem with fraud alerts or security freezes": [],
+  "Identity theft protection or other monitoring services": [
+   "Billing dispute for services",
+   "Didn't receive services that were advertised",
+   "Problem canceling credit monitoring or identify theft protection service",
+   "Problem with product or service terms changing",
+   "Received unwanted marketing or advertising"
+  ],
+  "Advertising and marketing, including promotional offers": [
+   "Confusing or misleading advertising about the credit card"
+  ],
+  "Problem with a purchase shown on your statement": [
+   "Credit card company isn't resolving a dispute about a purchase on your statement"
+  ]
+ },
+ "Credit card": {
+  "Closing your account": [
+   "Can't close your account",
+   "Company closed your account"
+  ],
+  "Other features, terms, or problems": [
+   "Add-on products and services",
+   "Credit card company forcing arbitration",
+   "Other problem",
+   "Privacy issues",
+   "Problem with balance transfer",
+   "Problem with cash advances",
+   "Problem with convenience check",
+   "Problem with customer service",
+   "Problem with rewards from credit card"
+  ],
+  "Problem with a purchase shown on your statement": [
+   "Card was charged for something you did not purchase with the card",
+   "Credit card company isn't resolving a dispute about a purchase on your statement",
+   "Overcharged for something you did purchase with the card"
+  ],
+  "Fees or interest": [
+   "Charged too much interest",
+   "Problem with fees",
+   "Unexpected increase in interest rate"
+  ],
+  "Incorrect information on your report": [
+   "Account information incorrect",
+   "Account status incorrect",
+   "Information belongs to someone else",
+   "Information is missing that should be on the report",
+   "Old information reappears or never goes away",
+   "Personal information incorrect",
+   "Public record information inaccurate"
+  ],
+  "Problem with a company's investigation into an existing problem": [
+   "Difficulty submitting a dispute or getting information about a dispute over the phone",
+   "Investigation took more than 30 days",
+   "Problem with personal statement of dispute",
+   "Their investigation did not fix an error on your report",
+   "Was not notified of investigation status or results"
+  ],
+  "Credit monitoring or identity theft protection services": [
+   "Billing dispute for services",
+   "Didn't receive services that were advertised",
+   "Problem canceling credit monitoring or identify theft protection service",
+   "Problem with product or service terms changing",
+   "Received unwanted marketing or advertising"
+  ],
+  "Getting a credit card": [
+   "Application denied",
+   "Card opened without my consent or knowledge",
+   "Delay in processing application",
+   "Problem getting a working replacement card",
+   "Sent card you never applied for"
+  ],
+  "Trouble using your card": [
+   "Account sold or transferred to another company",
+   "Can't use card to make purchases",
+   "Credit card company won't increase or decrease your credit limit"
+  ],
+  "Problem when making payments": [
+   "Problem during payment process",
+   "You never received your bill or did not know a payment was due"
+  ],
+  "Advertising and marketing, including promotional offers": [
+   "Confusing or misleading advertising about the credit card",
+   "Didn't receive advertised or promotional terms"
+  ],
+  "Improper use of your report": [
+   "Credit inquiries on your report that you don't recognize",
+   "Received unsolicited financial product or insurance offers after opting out",
+   "Report provided to employer without your written authorization",
+   "Reporting company used your report improperly"
+  ],
+  "Struggling to pay your bill": [
+   "Credit card company won't work with you while you're going through financial hardship",
+   "Filed for bankruptcy",
+   "Problem lowering your monthly payments"
+  ],
+  "Problem with fraud alerts or security freezes": [],
+  "Unable to get your credit report or credit score": [
+   "Other problem getting your report or credit score",
+   "Problem getting your free annual credit report"
+  ]
+ },
+ "Prepaid card": {
+  "Trouble using the card": [
+   "Problem adding money",
+   "Problem using the card to withdraw money from an ATM",
+   "Problem with a check written from your prepaid card account",
+   "Problem with direct deposit",
+   "Trouble getting information about the card",
+   "Trouble using the card to pay a bill",
+   "Trouble using the card to send money to another person",
+   "Trouble using the card to spend money in a store or online"
+  ],
+  "Unexpected or other fees": [],
+  "Advertising": [
+   "Changes in terms from what was offered or advertised",
+   "Confusing or misleading advertising about the card"
+  ],
+  "Problem with a purchase or transfer": [
+   "Card company isn't resolving a dispute about a purchase or transfer",
+   "Charged for a purchase or transfer you did not make with the card",
+   "Overcharged for a purchase or transfer you did make with the card"
+  ],
+  "Problem getting a card or closing an account": [
+   "Don't want a card provided by your employer or the government",
+   "Trouble closing card",
+   "Trouble getting a working replacement card",
+   "Trouble getting, activating, or registering a card"
+  ],
+  "Problem with overdraft": [
+   "Overdraft charges"
+  ]
+ },
+ "Payday loan, title loan, personal loan, or advance loan": {
+  "Problem when making payments": [],
+  "Confusing or misleading advertising or marketing": [],
+  "Getting a line of credit": [],
+  "Problem with the payoff process at the end of the loan": [],
+  "Received a loan you didn't apply for": [],
+  "Getting the loan": [],
+  "Problem with additional add-on products or services": [],
+  "Was approved for a loan, but didn't receive money": [],
+  "Charged fees or interest you didn't expect": [],
+  "Struggling to pay your loan": [],
+  "Can't stop withdrawals from your bank account": [],
+  "Problem with a company's investigation into an existing problem": [
+   "Difficulty submitting a dispute or getting information about a dispute over the phone",
+   "Investigation took more than 30 days",
+   "Problem with personal statement of dispute",
+   "Their investigation did not fix an error on your report",
+   "Was not notified of investigation status or results"
+  ],
+  "Issues with repayment": [],
+  "Vehicle was repossessed or sold the vehicle": [],
+  "Loan payment wasn't credited to your account": [],
+  "Money was taken from your bank account on the wrong day or for the wrong amount": [],
+  "Unexpected fees": [],
+  "Credit monitoring or identity theft protection services": [
+   "Billing dispute for services",
+   "Didn't receive services that were advertised",
+   "Problem canceling credit monitoring or identify theft protection service",
+   "Received unwanted marketing or advertising"
+  ],
+  "Incorrect information on your report": [
+   "Account information incorrect",
+   "Account status incorrect",
+   "Information belongs to someone else",
+   "Information is missing that should be on the report",
+   "Old information reappears or never goes away",
+   "Personal information incorrect"
+  ],
+  "Can't contact lender or servicer": [],
+  "Was approved for a loan, but didn't receive the money": [],
+  "Improper use of your report": [
+   "Credit inquiries on your report that you don't recognize",
+   "Received unsolicited financial product or insurance offers after opting out",
+   "Report provided to employer without your written authorization",
+   "Reporting company used your report improperly"
+  ],
+  "Vehicle was damaged or destroyed the vehicle": [],
+  "Problem with cash advance": [],
+  "Confusing or missing disclosures": [],
+  "Credit limit changed": [],
+  "Problem with fraud alerts or security freezes": [],
+  "Unable to get your credit report or credit score": [
+   "Other problem getting your report or credit score"
+  ],
+  "Problems receiving the advance": [],
+  "Property was sold": [],
+  "Lost or stolen refund": []
+ },
+ "Debt or credit management": {
+  "Problem with customer service": [],
+  "Didn't provide services promised": [],
+  "Confusing or misleading advertising or marketing": [],
+  "Charged upfront or unexpected fees": [],
+  "Confusing or missing disclosures": [],
+  "Unauthorized withdrawals or charges": []
+ }
+}

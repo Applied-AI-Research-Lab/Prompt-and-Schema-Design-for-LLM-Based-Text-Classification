@@ -1,0 +1,101 @@
+== data ==
+   shard counts (second build): [8932, 15067, 10850, 14961, 116158, 147110, 55443, 40011, 23531, 21703, 21589] sum 475355 | log: [('175638', '475355')]
+   test 2027, train 20000, held-out extra 300; test products: {'Credit reporting or other personal consumer reports': 1080, 'Debt collection': 220, 'Checking or savings account': 155, 'Credit card': 143, 'Mortgage': 69, 'Student loan': 60, 'Money transfer, virtual currency, or money service': 60, 'Vehicle loan or lease': 60, 'Prepaid card': 60, 'Debt or credit management': 60, 'Payday loan, title loan, personal loan, or advance loan': 60}
+   text overlap test/train 0 test/heldout 0 train/heldout 0 | duplicate texts within test 0 | ids overlap 0
+   window of test dates: 2023-07-02 2024-05-31 | texts > 50 chars: True | max text length 8000
+   truncated at 8,000 characters: 24 test items
+   FIRST BUILD (before de-duplication): test 2047; test narratives also in train 461 (0.2252); test narratives occurring more than once 295 (distinct 82, surplus copies 213)
+   taxonomy: products 11 | issues per product {'Money transfer, virtual c': 17, 'Checking or savings accou': 12, 'Vehicle loan or lease': 12, 'Debt collection': 7, 'Mortgage': 11, 'Student loan': 12, 'Credit reporting or other': 10, 'Credit card': 15, 'Prepaid card': 6, 'Payday loan, title loan, ': 31, 'Debt or credit management': 6} | all issues 90
+
+== experiment construction ==
+   E1 items 1000 | product options 11 | issue options 90 | b4 extra questions ['issue', 'sub_product', 'refund'] | b8 extra questions ['issue', 'sub_product', 'refund', 'phone_call', 'dollar_amount', 'first_person', 'length']
+   sub-product question options: 49
+   E2 items by product {'Credit reporting or other personal consumer reports': 200, 'Debt collection': 200, 'Checking or savings account': 155} total 555
+     Credit reporting or other pers: issue options 10, leaf options 37, sub-issue options per item 2-9
+     Debt collection: issue options 7, leaf options 32, sub-issue options per item 3-8
+     Checking or savings account: issue options 12, leaf options 48, sub-issue options per item 3-11
+   max leaves in any E2 product: 48
+   E3 items 1000 | swap items 157 Counter({'Credit card': 79, 'Checking or savings account': 78})
+   E4 items 1366 in-taxonomy 946 out-of-taxonomy 420 (extra held-out 300 + test 120 ) | options none/other 9 10
+   E4 out-of-taxonomy products: {'Vehicle loan or lease': 204, 'Student loan': 216}
+
+== E2 paired: flat leaf vs hierarchical (both stages correct) ==
+        model  n_common   flat   hier   diff      lo     hi      p  p_holm
+          jev       555 0.3495 0.3027 0.0468  0.0108 0.0829 0.0148  0.0825
+       openai       544 0.3695 0.3548 0.0147 -0.0221 0.0515 0.4797  0.4797
+     pplx_api       555 0.3550 0.3171 0.0378  0.0072 0.0685 0.0238  0.0855
+         pplx       555 0.3622 0.3225 0.0396  0.0072 0.0721 0.0214  0.0855
+         clef       555 0.3405 0.2919 0.0486  0.0144 0.0847 0.0086  0.0604
+ qwen_readout       555 0.3586 0.3153 0.0432  0.0090 0.0757 0.0138  0.0825
+gemma_readout       555 0.3640 0.3387 0.0252 -0.0072 0.0577 0.1654  0.3309
+   OpenAI flat accuracy answered 0.3668 (n=548); refusals as wrong 0.3622 (n=555)
+
+== E2 coherence: same request vs independently asked ==
+   jev: n 555, coherence independent 0.6234, same request 0.6324, McNemar p 0.3593, issue answer equal to separate request 0.9784
+   openai: n 547, coherence independent 0.7148, same request 0.7148, McNemar p 1, issue answer equal to separate request 1.0000
+   pplx_api: n 555, coherence independent 0.6811, same request 0.6811, McNemar p 1, issue answer equal to separate request 1.0000
+   clef: n 555, coherence independent 0.5550, same request 0.6973, McNemar p 4.437e-12, issue answer equal to separate request 0.8234
+
+== E4 paired: in-taxonomy accuracy without vs with 'Other' ==
+        model   n  acc_none  acc_other  diff_other      lo      hi  p_other  acc_noinfo  p_noinfo  p_holm_other  p_holm_noinfo
+          jev 946    0.7579     0.7442     -0.0137 -0.0243 -0.0042   0.0106      0.7368    0.0002        0.0637         0.0011
+       openai 946    0.8076     0.7981     -0.0095 -0.0190  0.0000   0.0784      0.7939    0.0044        0.3134         0.0177
+     pplx_api 946    0.8087     0.8087      0.0000 -0.0074  0.0074   1.0000      0.8044    0.3438        1.0000         0.3438
+         pplx 946    0.8129     0.8076     -0.0053 -0.0127  0.0021   0.2668      0.8044    0.0386        0.5337         0.0771
+         clef 946    0.8129     0.8044     -0.0085 -0.0148 -0.0021   0.0215      0.8013    0.0034        0.1074         0.0171
+ qwen_readout 946    0.7854     0.7770     -0.0085 -0.0180  0.0011   0.1338      0.7717    0.0192        0.4014         0.0575
+gemma_readout 946    0.8023     0.7844     -0.0180 -0.0275 -0.0106   0.0000      0.7822    0.0001        0.0001         0.0005
+
+== ModernBERT vs systems (E3 definition wording, same 1,000 items) ==
+   jev: ModernBERT 0.8120 vs 0.7490, McNemar p 2.504e-06
+   openai: ModernBERT 0.8120 vs 0.8060, McNemar p 0.6562
+   pplx_api: ModernBERT 0.8120 vs 0.8020, McNemar p 0.4264
+   pplx: ModernBERT 0.8120 vs 0.8060, McNemar p 0.6587
+   clef: ModernBERT 0.8120 vs 0.8080, McNemar p 0.7877
+   qwen_readout: ModernBERT 0.8120 vs 0.7840, McNemar p 0.02511
+   gemma_readout: ModernBERT 0.8120 vs 0.7960, McNemar p 0.2015
+   ModernBERT logged losses: ['2.9751', '0.3716', '0.5383', '0.6035', '0.4159', '0.6829', '0.9039', '0.3409', '0.2738', '0.1706', '0.4034', '0.2645', '0.4376', '0.0167']
+
+== E1 Jev repeat noise ==
+   product: identical probability vectors 0.672, identical decisions 0.986
+   issue: identical probability vectors 0.204, identical decisions 0.967
+
+== E2 requests/tokens ==
+   jev: issue 780.1, sub 697.5, hier total 1477.6, flat 1986.1, both 2262.6
+   openai: issue 515.8, sub 457.3, hier total 973.1, flat 1389.6, both 1651.5
+   pplx_api: issue 514.3, sub 452.1, hier total 966.4, flat 1472.3, both 1986.6
+   qwen_readout: issue 490.9, sub 424.5, hier total 915.4, flat 1505.8, both nan
+   gemma_readout: issue 530.3, sub 447.4, hier total 977.6, flat 1544.9, both nan
+
+== E1 billed input tokens per request ==
+   model  b1_product  b1_issue     b4     b8  per_added_filler  two_separate_b1
+     jev       913.5    2749.5 4115.5 4215.5              25.0           3663.1
+  openai       630.6    1893.6 3095.6 3679.6             146.0           2524.2
+pplx_api       633.1    1878.1 3800.5 5276.9             369.1           2511.2
+
+== E1 TV above noise, tie-aware Mann-Whitney (TV rounded to 1e-9; Jev's 2-decimal probabilities create exact ties) ==
+   model  target bundle  p_tie_aware
+     jev product     b4       0.3374
+     jev product     b8       0.2898
+     jev product b8last       0.1906
+     jev   issue     b4       0.6008
+     jev   issue     b8       0.3471
+     jev   issue b8last       0.5664
+pplx_api product     b4       1.0000
+pplx_api product     b8       1.0000
+pplx_api product b8last       1.0000
+pplx_api   issue     b4       1.0000
+pplx_api   issue     b8       1.0000
+pplx_api   issue b8last       1.0000
+  openai product     b4       1.0000
+  openai product     b8       1.0000
+  openai product b8last       1.0000
+  openai   issue     b4       1.0000
+  openai   issue     b8       1.0000
+  openai   issue b8last       1.0000
+    clef product     b4       0.0000
+    clef product     b8       0.0000
+    clef product b8last       0.0000
+    clef   issue     b4       0.0000
+    clef   issue     b8       0.0000
+    clef   issue b8last       0.0000

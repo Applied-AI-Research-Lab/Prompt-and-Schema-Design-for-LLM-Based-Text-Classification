@@ -1,0 +1,26 @@
+{
+ "jev": {
+  "expected": 30139,
+  "answered": 30139,
+  "complete": true,
+  "models_returned": [
+   "jev-1.13.0"
+  ]
+ },
+ "pplx_api": {
+  "expected": 30139,
+  "answered": 30139,
+  "complete": true,
+  "models_returned": [
+   "pplx-decider-v1.1-27b"
+  ]
+ },
+ "openai": {
+  "expected": 30139,
+  "answered": 30093,
+  "complete": false,
+  "models_returned": [
+   "gpt-6-luna"
+  ]
+ }
+}

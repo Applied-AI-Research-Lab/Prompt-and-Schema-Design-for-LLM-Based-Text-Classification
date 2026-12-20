@@ -1,0 +1,29 @@
+2026-10-14 20:02:03,966 runner INFO modernbert cfpb/e3_def: 1000 records, 1000 pending (shard 0/1) -> results/main/raw/modernbert/cfpb/e3_def.jsonl
+
+Loading weights:   0%|          | 0/172 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 172/172 [00:00<00:00, 7313.89it/s]
+[transformers] [1mModernBertForSequenceClassification LOAD REPORT[0m from: answerdotai/ModernBERT-large
+Key               | Status     | 
+------------------+------------+-
+decoder.bias      | UNEXPECTED | 
+classifier.weight | MISSING    | 
+classifier.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-10-14 20:02:13,420 baselines INFO epoch 0 step 0/1250 loss 2.9751
+2026-10-14 20:02:39,508 baselines INFO epoch 0 step 200/1250 loss 0.3716
+2026-10-14 20:03:05,823 baselines INFO epoch 0 step 400/1250 loss 0.5383
+2026-10-14 20:03:31,513 baselines INFO epoch 0 step 600/1250 loss 0.6035
+2026-10-14 20:03:56,697 baselines INFO epoch 0 step 800/1250 loss 0.4159
+2026-10-14 20:04:21,521 baselines INFO epoch 0 step 1000/1250 loss 0.6829
+2026-10-14 20:04:46,817 baselines INFO epoch 0 step 1200/1250 loss 0.9039
+2026-10-14 20:04:53,159 baselines INFO epoch 1 step 0/1250 loss 0.3409
+2026-10-14 20:05:18,174 baselines INFO epoch 1 step 200/1250 loss 0.2738
+2026-10-14 20:05:43,357 baselines INFO epoch 1 step 400/1250 loss 0.1706
+2026-10-14 20:06:08,010 baselines INFO epoch 1 step 600/1250 loss 0.4034
+2026-10-14 20:06:33,013 baselines INFO epoch 1 step 800/1250 loss 0.2645
+2026-10-14 20:06:57,209 baselines INFO epoch 1 step 1000/1250 loss 0.4376
+2026-10-14 20:07:21,624 baselines INFO epoch 1 step 1200/1250 loss 0.0167
+2026-10-14 20:07:30,807 baselines INFO done results/main/raw/modernbert/cfpb/e3_def.jsonl

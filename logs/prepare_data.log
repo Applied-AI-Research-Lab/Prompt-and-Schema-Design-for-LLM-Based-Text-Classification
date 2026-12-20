@@ -1,0 +1,25 @@
+2026-10-14 19:02:08,699 data INFO data/train-00000-of-00011.parquet: kept 8932
+2026-10-14 19:02:13,641 data INFO data/train-00001-of-00011.parquet: kept 15067
+2026-10-14 19:02:17,233 data INFO data/train-00002-of-00011.parquet: kept 10850
+2026-10-14 19:02:20,782 data INFO data/train-00003-of-00011.parquet: kept 14961
+2026-10-14 19:02:25,010 data INFO data/train-00004-of-00011.parquet: kept 116158
+2026-10-14 19:02:29,107 data INFO data/train-00005-of-00011.parquet: kept 147110
+2026-10-14 19:02:33,167 data INFO data/train-00006-of-00011.parquet: kept 55443
+2026-10-14 19:02:37,159 data INFO data/train-00007-of-00011.parquet: kept 40011
+2026-10-14 19:02:44,649 data INFO data/train-00008-of-00011.parquet: kept 23531
+2026-10-14 19:02:58,615 data INFO data/train-00009-of-00011.parquet: kept 21703
+2026-10-14 19:03:02,385 data INFO data/train-00010-of-00011.parquet: kept 21589
+2026-10-14 19:03:06,170 data INFO pool 475355 -> test 2047, train 20000; products in test: {'Credit reporting or other personal consumer reports': 1247, 'Debt collection': 175, 'Credit card': 111, 'Checking or savings account': 94, 'Student loan': 60, 'Prepaid card': 60, 'Debt or credit management': 60, 'Money transfer, virtual currency, or money service': 60, 'Mortgage': 60, 'Vehicle loan or lease': 60, 'Payday loan, title loan, personal loan, or advance loan': 60}
+2026-10-14 19:04:17,451 data INFO data/train-00000-of-00011.parquet: kept 8932
+2026-10-14 19:04:17,990 data INFO data/train-00001-of-00011.parquet: kept 15067
+2026-10-14 19:04:18,504 data INFO data/train-00002-of-00011.parquet: kept 10850
+2026-10-14 19:04:18,972 data INFO data/train-00003-of-00011.parquet: kept 14961
+2026-10-14 19:04:19,877 data INFO data/train-00004-of-00011.parquet: kept 116158
+2026-10-14 19:04:20,927 data INFO data/train-00005-of-00011.parquet: kept 147110
+2026-10-14 19:04:21,546 data INFO data/train-00006-of-00011.parquet: kept 55443
+2026-10-14 19:04:22,060 data INFO data/train-00007-of-00011.parquet: kept 40011
+2026-10-14 19:04:22,570 data INFO data/train-00008-of-00011.parquet: kept 23531
+2026-10-14 19:04:23,078 data INFO data/train-00009-of-00011.parquet: kept 21703
+2026-10-14 19:04:23,553 data INFO data/train-00010-of-00011.parquet: kept 21589
+2026-10-14 19:04:36,351 data INFO identical narratives removed: 175638 of 475355
+2026-10-14 19:04:38,763 data INFO pool 299717 -> test 2027, train 20000; products in test: {'Credit reporting or other personal consumer reports': 1080, 'Debt collection': 220, 'Checking or savings account': 155, 'Credit card': 143, 'Mortgage': 69, 'Student loan': 60, 'Money transfer, virtual currency, or money service': 60, 'Vehicle loan or lease': 60, 'Prepaid card': 60, 'Debt or credit management': 60, 'Payday loan, title loan, personal loan, or advance loan': 60}

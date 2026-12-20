@@ -1,0 +1,49 @@
+
+== coverage: frozen 115 rows, recomputed 115, unmatched 0
+   max |diff| per column: {'answered': 0.0, 'unresolved_errors': 0.0}
+   refused ids per model: {'clef': 0, 'gemma_readout': 0, 'jev': 0, 'modernbert': 0, 'openai': 16, 'pplx': 0, 'pplx_api': 0, 'qwen_readout': 0} | duplicate rows (rows > unique): 0
+
+== e1: frozen 32 rows, recomputed 32, unmatched 0
+   max |diff| per column: {'n': 0.0, 'acc_b1': 0.0, 'acc': 0.0, 'acc_diff': 0.0, 'lo': 0.0, 'hi': 0.0, 'equivalent_2pp': 0, 'flip_rate': 0.0, 'tv_mean': 0.0, 'tv_p95': 0.0, 'noise_tv_mean': 0.0, 'p_tv_above_noise': 0.0}
+   pplx_api product: target probabilities identical to b1 (of 1000): {'b4': 1000, 'b8': 1000, 'b8last': 1000, 'b1rep': 1000}; extra answers missing 0/17000
+   pplx_api issue: target probabilities identical to b1 (of 1000): {'b4': 1000, 'b8': 1000, 'b8last': 1000, 'b1rep': 1000}; extra answers missing 0/17000
+   openai product: target probabilities identical to b1 (of 1000): {'b4': 1000, 'b8': 1000, 'b8last': 1000, 'b1rep': 1000}; extra answers missing 0/17000
+   openai issue: target probabilities identical to b1 (of 1000): {'b4': 1000, 'b8': 1000, 'b8last': 1000, 'b1rep': 1000}; extra answers missing 0/17000
+   jev product: target probabilities identical to b1 (of 1000): {'b4': 659, 'b8': 659, 'b8last': 654, 'b1rep': 672}; extra answers missing 0/17000
+   jev issue: target probabilities identical to b1 (of 1000): {'b4': 208, 'b8': 205, 'b8last': 219, 'b1rep': 204}; extra answers missing 0/17000
+   clef product: target probabilities identical to b1 (of 1000): {'b4': 0, 'b8': 0, 'b8last': 0, 'b1rep': 1000}; extra answers missing 0/17000
+   clef issue: target probabilities identical to b1 (of 1000): {'b4': 0, 'b8': 0, 'b8last': 0, 'b1rep': 997}; extra answers missing 0/17000
+   mean input tokens per request (b1/b4/b8): {'pplx_api/product': {'b1': 633.1, 'b4': 3800.5, 'b8': 5276.9}, 'pplx_api/issue': {'b1': 1878.1, 'b4': 3800.5, 'b8': 5276.9}, 'openai/product': {'b1': 630.6, 'b4': 3095.6, 'b8': 3679.6}, 'openai/issue': {'b1': 1893.6, 'b4': 3095.6, 'b8': 3679.6}, 'jev/product': {'b1': 913.5, 'b4': 4115.5, 'b8': 4215.5}, 'jev/issue': {'b1': 2749.5, 'b4': 4115.5, 'b8': 4215.5}}
+
+== e2: frozen 7 rows, recomputed 7, unmatched 0
+   max |diff| per column: {'n': 0.0, 'issue_acc': 0.0, 'stage2_acc_given_true_issue': 0.0, 'hierarchical_acc': 0.0, 'flat_acc': 0.0, 'coherence_independent': 0.0, 'tokens_hier_per_item': 0.0, 'tokens_flat_per_item': 0.0, 'coherence_same_request': 0.0}
+
+== e3: frozen 22 rows, recomputed 22, unmatched 0
+   max |diff| per column: {'n': 0.0, 'accuracy': 0.0, 'macro_f1': 0.0, 'ece': 0.0, 'brier': 0.0, 'nll': 0.0, 'aurc': 0.0, 'cov_at_2pct_risk': 0.0, 'p_mcnemar_vs_def': 0.0, 'p_holm': 0.0}
+   frozen ECE inside the random-tie range: 22 / 22 | widest range per model: {'clef': 0.0, 'gemma_readout': 0.0, 'jev': 0.0, 'modernbert': 0.0, 'openai': 0.0, 'pplx': 0.0, 'pplx_api': 0.0, 'qwen_readout': 0.0}
+
+== e3_swap: frozen 7 rows, recomputed 7, unmatched 0
+   max |diff| per column: {'n': 0.0, 'acc_def': 0.0, 'acc_swapped': 0.0, 'steered_to_swapped_label': 0.0}
+
+== e4: frozen 21 rows, recomputed 21, unmatched 0
+   max |diff| per column: {'n_in_taxonomy': 0.0, 'n_out_of_taxonomy': 0.0, 'in_taxonomy_acc': 0.0, 'oot_auroc': 0.0, 'false_abstain_rate': 0.0, 'oot_recall': 0.0}
+
+== efficiency: frozen 115 rows, recomputed 115, unmatched 0
+   max |diff| per column: {'input_tokens_mean': 0.0, 'latency_mean_s': 0.0, 'usd_per_1k': 0.0}
+
+== run facts ==
+   clef: conditions 21, records 19475, answered 19475, refused 0
+   gemma_readout: conditions 10, records 8920, answered 8920, refused 0
+   jev: conditions 21, records 19475, answered 19475, refused 0
+   modernbert: conditions 1, records 1000, answered 1000, refused 0
+   openai: conditions 21, records 19475, answered 19459, refused 16
+   pplx: conditions 10, records 8920, answered 8920, refused 0
+   pplx_api: conditions 21, records 19475, answered 19475, refused 0
+   qwen_readout: conditions 10, records 8920, answered 8920, refused 0
+   OpenAI refusals by condition: [['e2_issue', 1], ['e2_sub_gold', 5], ['e2_flat', 7], ['e2_both', 1], ['e3_rules', 1], ['e4_none', 1]]
+   complaints refused in more than one condition: 3
+   jev: input tokens 42,224,095, cost $1.77, models echoed {'jev-1.13.0'}
+   pplx_api: input tokens 40,794,325, cost $0.82, models echoed {'pplx-decider-v1.1-27b'}
+   openai: input tokens 32,777,741, cost $3.28, models echoed {'gpt-6-luna'}
+   GPU-h: {'clef': 2.135, 'pplx': 0.455, 'qwen_readout': 4.617, 'gemma_readout': 0.555, 'modernbert': 0.001} total 7.762
+   hosted vs local Perplexity: 8920 shared decisions, agreement 0.9732, min 300-window 0.936, windows 30

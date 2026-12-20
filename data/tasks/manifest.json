@@ -1,0 +1,25 @@
+{
+ "source": "davidheineman/consumer-finance-complaints-large (archived CFPB snapshot; CFPB data public domain)",
+ "window": [
+  "2023-07-01",
+  "2024-05-31"
+ ],
+ "pool_after_filters": 299717,
+ "n_test": 2027,
+ "n_train": 20000,
+ "n_heldout_extra": 300,
+ "test_products": {
+  "Checking or savings account": 155,
+  "Debt collection": 220,
+  "Student loan": 60,
+  "Money transfer, virtual currency, or money service": 60,
+  "Vehicle loan or lease": 60,
+  "Mortgage": 69,
+  "Credit card": 143,
+  "Credit reporting or other personal consumer reports": 1080,
+  "Prepaid card": 60,
+  "Debt or credit management": 60,
+  "Payday loan, title loan, personal loan, or advance loan": 60
+ },
+ "sha256_test": "e86a1edc94f6c4d2286df30853386c130a6aba53f625ca68445fff5499573208"
+}

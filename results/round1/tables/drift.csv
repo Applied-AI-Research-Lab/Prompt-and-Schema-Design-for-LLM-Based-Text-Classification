@@ -1,0 +1,9 @@
+model,target,n,decision_agreement,identical_probs,acc_round1,acc_main,tv_mean,models_returned
+jev,product,1000,0.989,0.659,0.747,0.751,0.010287979799,jev-1.13.0
+jev,issue,1000,0.967,0.21,0.288,0.291,0.030980303028000002,jev-1.13.0
+pplx_api,product,1000,0.957,0.0,0.812,0.802,0.10007236505,pplx-decider-v1.1-27b
+pplx_api,issue,1000,0.755,0.0,0.286,0.306,0.247838426222,pplx-decider-v1.1-27b
+openai,product,1000,1.0,1.0,0.806,0.806,0.0,gpt-6-luna
+openai,issue,1000,1.0,1.0,0.334,0.334,0.0,gpt-6-luna
+clef,product,1000,1.0,1.0,0.808,0.808,0.0,None
+clef,issue,1000,1.0,0.998,0.229,0.229,6.643100000000001e-08,None
